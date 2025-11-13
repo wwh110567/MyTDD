@@ -15,5 +15,9 @@ class FormulaTest {
     void Formula54() {
         assertEquals(10, Formula1.formula(5, 4));
     }
+    @Test
+    void Formula105() {
+        assertEquals(25, Formula1.formula(10, 5));
+    }
 
 }
