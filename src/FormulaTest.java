@@ -35,5 +35,9 @@ class FormulaTest {
     void Formula00() {
         assertEquals(0, Formula1.formula(0, 0));
     }
+    @Test
+    void Formula23() {
+        assertEquals(3, Formula1.formula(2, 3));
+    }
 
 }
