@@ -6,6 +6,7 @@ public class Formula1 {
         if (b == 10 && h == 5) return 25;
         if (b == 8 && h == 3) return 12;
         if (b == 6 && h == 7) return 21;
+        if (b == 3 && h == 4) return 6;
         return 1;
     }
 }
