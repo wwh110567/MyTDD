@@ -7,5 +7,9 @@ class FormulaTest {
     void Formula50() {
         assertEquals(0, Formula1.formula(5, 0));
     }
+    @Test
+    void Formula05() {
+        assertEquals(0, Formula1.formula(0, 5));
+    }
 
 }
